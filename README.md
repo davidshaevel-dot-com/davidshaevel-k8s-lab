@@ -168,6 +168,8 @@ has no timer and no `make reveal`. `make plant` is only for scenarios 2 and 3.
 3. Fix it the way you would in production. (`make heal` is the reset button, not the fix.)
 4. Write the cause down, stop the timer, then run `make reveal`.
 5. Copy `runs/TEMPLATE.md` to `runs/YYYY-MM-DD-s<n>-<short-name>.md` and fill it in.
+   Screenshots, if you take any, go in `runs/images/`, named with the same date and
+   scenario prefix.
 6. Read the walkthrough (below) and compare.
 7. `make heal`, `make status`, and go again: each plant is a fresh draw. Optionally run
    `make clear-events` first: events stay in the namespace for about an hour, and the last
@@ -224,7 +226,7 @@ docs/           reference pages: kubectl and the Azure portal, side by side
 scenarios/      one folder per scenario: scenario.txt (the alert) and walkthrough.md;
                 the warm-up (0) has exercise.md in place of scenario.txt; scenario 4
                 adds exercise.md and controller/ (a Go module)
-runs/           run logs, one per attempt, and their templates
+runs/           run logs, one per attempt, their screenshots in images/, and their templates
 tests/          shell tests for the fault machinery, and the kind end-to-end run
 ```
 

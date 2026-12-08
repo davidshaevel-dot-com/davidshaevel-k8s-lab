@@ -87,7 +87,7 @@ davidshaevel-k8s-lab/
 │   │                          # 0-warm-up-…: exercise.md in place of scenario.txt, plants nothing
 │   │                          # 4-namespace-guardrails-controller: also exercise.md and controller/
 │   │                          #   (Go module); plants nothing; its walkthrough is read first
-│   ├── runs/                  # David's run logs + TEMPLATE.md, TEMPLATE-warm-up.md
+│   ├── runs/                  # David's run logs (screenshots in images/) + TEMPLATE.md, TEMPLATE-warm-up.md
 │   └── tests/                 # Shell tests for the fault machinery
 └── <feature-worktrees>/       # Flat
 ```
