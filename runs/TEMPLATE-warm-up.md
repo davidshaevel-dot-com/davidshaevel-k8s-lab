@@ -1,6 +1,6 @@
 # Warm-up: trace a healthy rollout
 
-<!-- Copy to runs/YYYY-MM-DD-s0-warm-up.md. Your own words, from what you saw. -->
+<!-- Copy to runs/YYYY-MM-DD-s0-warm-up.md. Your own words, from what you saw. Screenshots go in runs/images/, with the same date and scenario prefix. -->
 
 - **Date:** YYYY-MM-DD
 - **Cluster:** AKS | kind
